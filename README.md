@@ -36,25 +36,25 @@ Due to the large size of the dataset, we host the pre-processed data on Hugging 
 
 ```text
 .
-©À©¤©¤ config/              # Tokenizer parameter configurations
-©À©¤©¤ data/                # Dataset storage (Download from Hugging Face)
-©¦   ©À©¤©¤ labels/          # Ground truth labels for tasks
-©¦   ©À©¤©¤ processed/       # Intermediate processed data
-©¦   ©À©¤©¤ query/           # Data for retrieval tasks
-©¦   ©¸©¤©¤ split/           # Train/Test/Validation splits
-©À©¤©¤ log/                 # Training logs
-©À©¤©¤ models/              # Core model architecture definitions
-©À©¤©¤ process_data/        # Data processing pipelines
-©¦   ©À©¤©¤ process_graph/   # Tools for handling graph data (CDFG)
-©¦   ©À©¤©¤ process_summary/ # Tools for handling text data (LLM summaries)
-©¦   ©¸©¤©¤ pyverilog/       # PyVerilog tool for RTL-to-Graph parsing
-©À©¤©¤ task/                # Scripts for downstream tasks (PPA, Retrieval)
-©À©¤©¤ tokenizer/           # Circuit initialization and tokenizer settings
-©À©¤©¤ utils/               # Utility helper functions
-©À©¤©¤ get_emb_design.py    # Inference script to generate circuit embeddings
-©À©¤©¤ main.py              # Main entry point for Pre-training
-©À©¤©¤ requirements.txt     # Python dependencies
-©¸©¤©¤ total_design_list_valid.json  # List of valid circuits used
+â”œâ”€â”€ config/              # Tokenizer parameter configurations
+â”œâ”€â”€ data/                # Dataset storage (Download from Hugging Face)
+â”‚   â”œâ”€â”€ labels/          # Ground truth labels for tasks
+â”‚   â”œâ”€â”€ processed/       # Intermediate processed data
+â”‚   â”œâ”€â”€ query/           # Data for retrieval tasks
+â”‚   â””â”€â”€ split/           # Train/Test/Validation splits
+â”œâ”€â”€ log/                 # Training logs
+â”œâ”€â”€ models/              # Core model architecture definitions
+â”œâ”€â”€ process_data/        # Data processing pipelines
+â”‚   â”œâ”€â”€ process_graph/   # Tools for handling graph data (CDFG)
+â”‚   â”œâ”€â”€ process_summary/ # Tools for handling text data (LLM summaries)
+â”‚   â””â”€â”€ pyverilog/       # PyVerilog tool for RTL-to-Graph parsing
+â”œâ”€â”€ task/                # Scripts for downstream tasks (PPA, Retrieval)
+â”œâ”€â”€ tokenizer/           # Circuit initialization and tokenizer settings
+â”œâ”€â”€ utils/               # Utility helper functions
+â”œâ”€â”€ get_emb_design.py    # Inference script to generate circuit embeddings
+â”œâ”€â”€ main.py              # Main entry point for Pre-training
+â”œâ”€â”€ requirements.txt     # Python dependencies
+â””â”€â”€ total_design_list_valid.json  # List of valid circuits used
 ```
 
 ---
