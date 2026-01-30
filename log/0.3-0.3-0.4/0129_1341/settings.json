@@ -1,0 +1,18 @@
+{
+    "lr": 0.0001,
+    "opt": "adam",
+    "sigma": 0.005,
+    "dropout": 0.2,
+    "nhead": 4,
+    "nlayer": 3,
+    "device": 3,
+    "epoch": 50,
+    "batch_size": 6,
+    "embedding_size": 768,
+    "hidden_dim": 384,
+    "forward_dim": 768,
+    "split_ratio": "0.3-0.3-0.4",
+    "wo_bit_width": false,
+    "wo_density": false,
+    "wo_max_path": false
+}

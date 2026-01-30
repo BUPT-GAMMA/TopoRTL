@@ -1,0 +1,5 @@
+{
+  "openai_key": "API_KEY",
+  "deepseek_key": "API_KEY",
+  "gemini_key": "API_KEY"
+}

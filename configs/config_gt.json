@@ -1,0 +1,21 @@
+{
+  "embed_dim" : 768,
+  "feat_dim" : 28,
+  "num_hidden" : 256,
+  "num_layers" : 7,
+  "loss_fn" : "mse",
+  "activation" : "gelu",
+  "dropout" : 0.0,
+  "mask_rate" : 0.5,
+  "replace_rate":0.1,
+  "alpha_l":2,
+  "concat_hidden" : false,
+  "node_dim" : 28,
+  "edge_dim":12,
+  "num_heads" : 4,
+  "max_degree" : 256,
+  "num_spatial" : 64,
+  "multi_hop_max_dist" : 5,
+  "pre_layernorm" : true,
+  "encoding": true
+}

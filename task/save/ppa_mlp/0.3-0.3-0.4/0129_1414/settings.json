@@ -1,0 +1,10 @@
+{
+    "split_ratio": "0.3-0.3-0.4",
+    "embed_save_dir": "../embed/0129_1402",
+    "epoch": 50,
+    "finetune_epochs": 100,
+    "batch_size": 8,
+    "lr": 0.001,
+    "device": 3,
+    "norm_func": "log1p"
+}
