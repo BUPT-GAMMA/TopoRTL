@@ -162,7 +162,6 @@ class Graph:
                 width = width_node.width
                 width_list.append(width)
         assert len(neighbor) == len(width_list)
-        # zmy: 2025.6.4
         width_list = [width for width in width_list if width]
         if len(width_list) == 0:
             return None

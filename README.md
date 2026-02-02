@@ -36,7 +36,7 @@ Due to the large size of the dataset, we host the pre-processed data on Hugging 
 
 ```text
 .
-├── config/              # Tokenizer parameter configurations
+├── configs/              # Tokenizer parameter configurations
 ├── data/                # Dataset storage (Download from Hugging Face)
 │   ├── labels/          # Ground truth labels for tasks
 │   ├── processed/       # Intermediate processed data

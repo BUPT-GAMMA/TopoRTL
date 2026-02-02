@@ -107,40 +107,16 @@ def shuffle_tensor(tensor):
 
 
 def mean_squared_error(y_true, y_pred):
-    """
-    计算均方根误差（RMSE）
-    Args:
-    - y_true: 真实值
-    - y_pred: 预测值
-    Returns:
-    - rmse: 均方根误差
-    """
     mse = torch.sum((y_true - y_pred) ** 2)
     return mse.item()
 
 
 def mean_absolute_error(y_true, y_pred):
-    """
-    计算平均绝对误差（MAE）
-    Args:
-    - y_true: 真实值
-    - y_pred: 预测值
-    Returns:
-    - mae: 平均绝对误差
-    """
     mae = torch.sum(torch.abs(y_true - y_pred))
     return mae.item()
 
 
 def mean_absolute_relative_error(y_true, y_pred):
-    """
-    计算平均绝对相对误差（MARE）
-    Args:
-    - y_true: 真实值
-    - y_pred: 预测值
-    Returns:
-    - mare: 平均绝对相对误差
-    """
     mask = y_true != 0
     abs_relative_error = torch.abs((y_true[mask] - y_pred[mask]))
     ground_truth = y_true[mask]
@@ -150,14 +126,6 @@ def mean_absolute_relative_error(y_true, y_pred):
 
 
 def mean_absolute_percentage_error(y_true, y_pred):
-    """
-    计算平均绝对百分比误差（MAPE）
-    Args:
-    - y_true: 真实值
-    - y_pred: 预测值
-    Returns:
-    - mape: 平均绝对百分比误差
-    """
     mask = y_true != 0
     abs_percentage_error = torch.abs((y_true[mask] - y_pred[mask]) / y_true[mask]) * 100.0
     mape = torch.sum(abs_percentage_error)
@@ -165,7 +133,6 @@ def mean_absolute_percentage_error(y_true, y_pred):
 
 
 def kendall_tau_torch(y_true, y_pred):
-    """计算每组的肯达尔τ指数"""
     tau = []
     for i in range(y_true.shape[0]):
         tau.append(kendalltau(y_true[i].cpu().numpy(), y_pred[i].cpu().numpy())[0])
@@ -173,7 +140,6 @@ def kendall_tau_torch(y_true, y_pred):
 
 
 def spearman_r_torch(y_true, y_pred):
-    """计算每组的斯皮尔曼指数"""
     rho = []
     for i in range(y_true.shape[0]):
         rho.append(spearmanr(y_true[i].cpu().numpy(), y_pred[i].cpu().numpy())[0])
