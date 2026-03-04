@@ -140,7 +140,7 @@ python main.py
 Once training is complete, load the pre-trained model to generate embeddings for each circuit design:
 
 ```bash
-python get_emb_design.py --pretrain_dir ./save/{your_model_timestamp}
+python get_emb_design.py --pretrain_dir ./save/{split_ratio}/{your_model_timestamp}
 ```
 *Replace `{your_model_timestamp}` with the specific directory name generated in the `save` folder.*
 
